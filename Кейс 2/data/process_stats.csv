@@ -1,0 +1,29 @@
+section,metric,value,extra
+activity,Первичная проверка,1174,specialist 1174
+activity,Согласование руководителем,1129,manager 1129
+activity,Проверка бюджета,911,finance 911
+activity,Исполнение закупки,911,procurement 911
+activity,Заявка выполнена,911,system 911
+activity,Дополнительное согласование,209,director 209
+activity,Доработка заявки,174,requester 174
+activity,Заявка отклонена,63,system 63
+activity,Заявка отменена,26,system 26
+duration_hours,Первичная проверка,0.7,1174
+duration_hours,Согласование руководителем,2.76,1129
+duration_hours,Проверка бюджета,2.11,911
+duration_hours,Исполнение закупки,65.4,911
+duration_hours,Заявка выполнена,0.0,911
+duration_hours,Дополнительное согласование,18.43,209
+duration_hours,Доработка заявки,3.35,174
+duration_hours,Заявка отклонена,0.0,63
+duration_hours,Заявка отменена,0.0,26
+returns,0 возвратов,844,
+returns,1 возвратов,138,
+returns,2 возвратов,18,
+ending,Заявка выполнена,911,91.1
+ending,Заявка отклонена,63,6.3
+ending,Заявка отменена,26,2.6
+threshold,заявок от 150 000,228,
+threshold,из них с допсогласованием,209,91.7
+threshold,заявок до 150 000,772,
+threshold,из них с допсогласованием,0,0.0
